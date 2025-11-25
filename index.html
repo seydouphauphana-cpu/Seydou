@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Souvenirs de Classe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PAGE D’ACCÈS -->
+  <div id="password-page">
+    <div class="password-box">
+      <h2>🔐 Accès réservé à la classe</h2>
+      <input type="password" id="password-input" placeholder="Entrez le mot de passe" />
+      <button id="login-btn">Entrer</button>
+      <p id="error-msg"></p>
+    </div>
+  </div>
+
+  <!-- CONTENU DU SITE -->
+  <div id="main-content" style="display:none;">
+    <header>
+      <h1>Souvenirs de Classe</h1>
+      <nav>
+        <ul>
+          <li><a href="#photos">Photos</a></li>
+          <li><a href="#videos">Vidéos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="mode-toggle">🌙</button>
+    </header>
+
+    <section id="intro" class="fade-in">
+      <h2>Bienvenue sur notre site 🎓</h2>
+      <p>Revivez les meilleurs moments de notre année scolaire à travers des photos et vidéos !</p>
+    </section>
+
+    <section id="photos" class="gallery fade-in">
+      <h2>📷 Galerie Photos</h2>
+      <div class="grid">
+        <img src="images/photo1.jpg" alt="Souvenir 1">
+        <img src="images/photo2.jpg" alt="Souvenir 2">
+        <img src="images/photo3.jpg" alt="Souvenir 3">
+        <img src="images/photo4.jpg" alt="Souvenir 4">
+      </div>
+    </section>
+
+    <section id="videos" class="gallery fade-in">
+      <h2>🎥 Galerie Vidéos</h2>
+      <div class="grid">
+        <video controls src="videos/video1.mp4"></video>
+        <video controls src="videos/video2.mp4"></video>
+      </div>
+    </section>
+
+    <section id="add-content" class="fade-in">
+      <h2>➕ Ajouter du contenu</h2>
+      <form id="add-content-form">
+        <label for="text-input">Texte :</label>
+        <textarea id="text-input" placeholder="Ajouter un texte..." rows="3"></textarea>
+
+        <label for="photo-input">Photo :</label>
+        <input type="file" id="photo-input" accept="image/*">
+
+        <label for="video-input">Vidéo :</label>
+        <input type="file" id="video-input" accept="video/*">
+
+        <button type="submit">Ajouter</button>
+      </form>
+      <p id="add-content-msg"></p>
+    </section>
+
+    <section id="contact" class="fade-in">
+      <h2>📩 Contact</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Nom" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Votre message..." required></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+      <p id="msg-confirm"></p>
+    </section>
+
+    <footer>
+      <p>© 2025 - Classe BTS Informatique | Fait avec 💻 et ☕</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
